@@ -1,0 +1,3 @@
+TO DO 
+
+explain pipeline with obs-studio, nginx with rtmp module, wowza, ffmpeg ...
