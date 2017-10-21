@@ -1,4 +1,4 @@
-# Menu
+# Wiki Menu
 * [Home][home]
 * [Usage][usage]
 * [Multilingual Streaming][multilingual]
