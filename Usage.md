@@ -21,4 +21,5 @@ For more info and guides on using OBS-Studio, please refer to [Obs-Studio websit
 * Settings > Output > Output Mode: Advanced
 * Streaming tab > check box 'Dynamic Variable Bitrate'
 * OBS-Studio has a frame dropping feature which activates when stream congestion is detected; it can work along the Dynamical Variable Bitrate which activates earlier when a congestion is detected. Or it can be disabled if one prefers so for some reason. If frame dropping is enabled (default), the client player will miss obviously some frames. If frame dropping is disabled, the client player will experience frozen frames and maybe accelerated frames. In my case-use where continuity of the stream is paramount, frozen frames are not an issue while dropped frames are.  
-* To disable frame drops: Settings > Output > Output Mode: Advanced > Streaming tab > check box 'Disable Frame Drops'
+* On release 20.1.0 : to disable frame drops: Settings > Output > Output Mode: Advanced > Streaming tab > check box 'Disable Frame Drops'
+* On release 20.1.1 : the disabling of frame drops has been replaced by a frame drop increased threshold (1 min instead of 700 ms). This is experimental; my goal is to test under extreme network conditions with unstable bandwidth. 
