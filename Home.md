@@ -95,11 +95,16 @@ All the releases include the browser module, surround sound and dynamical variab
 
 Follow the build instructions in [Vanilla OBS-Studio wiki](https://github.com/jp9000/obs-studio/wiki).
 
+BEWARE:  
+* compile branch multichannelaudio (will have all multichannel capabilities) and NOT branch multichannel (early attempt)
+* in order to have dynamical variable bitrate, compile branch multi_dynamic (has both multichannel and variable bitrate)
+
+
 Up to 7.1 channel layouts, regular ffmpeg will work for aac; for recording opus + mkv, up to 255 channels will work with mapping_family option.  
 
-In order to enable 8.0 and 16.0 aac and mpeg-ts + opus streaming for up to 255 channels, a patched ffmpeg is necessary. The patches I wrote are still under review with ffmpeg-devel ML.   
-The aac patch can be found on my ffmpeg repo.   
-The mpegts+opus patch can be found in the ffmpeg-devel mail-list.
+In order to enable 8.0 and 16.0 aac and mpeg-ts + opus streaming for up to 255 channels, a patched ffmpeg is necessary. The patches I wrote for opus are still under review with ffmpeg-devel ML.   
+The aac patch can be found on my ffmpeg repo (aacdev branch) ==> it has been incorporated in ffmpeg master branch so for aac encoding you just need to compile ffmpeg git head.  
+The mpegts+opus patch can be found in the opusdev branch.
 However the binaries provided here do include these patched ffmpeg.
 
 
