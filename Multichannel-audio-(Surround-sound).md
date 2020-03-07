@@ -1,13 +1,13 @@
 ***
 
 ### Table of Contents:
-* [Multichannel audio (Surround sound)](#Multichannel-audio-(Surround-sound))
+* [Multichannel audio (Surround sound)](#Multichannel-audio)
   * [Features:](#Features:)
   * [How to enable surround sound](#How-to-enable-surround-sound)
-  * [Some advanced uses (mpegts and opus)](#Some-advanced-uses-(mpegts-and-opus))
+  * [Some advanced uses: mpegts and opus](#Some-advanced-uses:-mpegts-and-opus)
 ***
 
-# **Multichannel audio (Surround sound)** :  
+# **Multichannel audio** :  
 This is a fork of OBS-Studio bringing support of **surround sound** streaming and recording up to 16 channels. 
 This expands on surround sound capabilities of vanilla obs (which I coded for it with a limitation to 8 audio channels) for  streaming and recording.
 
@@ -80,7 +80,7 @@ In Settings > Output > Mode: Advanced, go to Audio tab :
 
 ![](https://i.imgur.com/LQ1tDYf.png)
 
-## Some advanced uses (mpegts and opus)
+## **Some advanced uses: mpegts and opus**
 * standard rtmp streaming: works out of the box.
 * rtmp or mpeg-ts streaming with aac or opus from ffmpeg : 
     * Go to `Settings > Output > Output Mode: Advanced  > Recording` tab > `Custom Output (FFmpeg) > FFmpeg Output Type`: Select `Output to URL` . 
