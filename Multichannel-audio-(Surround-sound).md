@@ -4,7 +4,7 @@
 * [Multichannel audio (Surround sound)](#Multichannel-audio-(Surround-sound))
   * [Features:](#Features:)
   * [How to enable surround sound](#How-to-enable-surround-sound)
-  * [Some advanced uses (mpegts/opus)](#Some-advanced-uses-(mpegts/opus))
+  * [Some advanced uses (mpegts and opus)](#Some-advanced-uses-(mpegts-and-opus))
 ***
 
 # **Multichannel audio (Surround sound)** :  
@@ -80,7 +80,7 @@ In Settings > Output > Mode: Advanced, go to Audio tab :
 
 ![](https://i.imgur.com/LQ1tDYf.png)
 
-## Some advanced uses (mpegts/opus)
+## Some advanced uses (mpegts and opus)
 * standard rtmp streaming: works out of the box.
 * rtmp or mpeg-ts streaming with aac or opus from ffmpeg : 
     * Go to `Settings > Output > Output Mode: Advanced  > Recording` tab > `Custom Output (FFmpeg) > FFmpeg Output Type`: Select `Output to URL` . 
