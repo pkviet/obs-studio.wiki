@@ -2,12 +2,13 @@
 
 ### Table of Contents:
 * [Multichannel audio (Surround sound)](#Multichannel-audio)
-  * [Features:](#Features:)
+  * [Features](#Features)
   * [How to enable surround sound](#How-to-enable-surround-sound)
-  * [Some advanced uses: mpegts and opus](#Some-advanced-uses:-mpegts-and-opus)
+  * [Avanced uses](#advanced-uses) 
+
 ***
 
-# **Multichannel audio** :  
+# **Multichannel audio** 
 This is a fork of OBS-Studio bringing support of **surround sound** streaming and recording up to 16 channels. 
 This expands on surround sound capabilities of vanilla obs (which I coded for it with a limitation to 8 audio channels) for  streaming and recording.
 
@@ -23,7 +24,7 @@ As of now, the following services have been tested and are compatible with live 
 Surround sound is not as yet compatible with neither **Facebook Live** nor **YouTube Live** (only the first two channels are kept).  
 However it should work with **Facebook Live 360** for ambisonics streaming (at least for order 1 ambisonics; others untested)
 
-## **Features:** 
+## **Features** 
 * Recording and Streaming multichannel audio sources (surround sound).
 * Compatible streaming services: Twitch, Mixer rtmp (not ftl), smashcast, FB 360 live
 * Compatible protocols:   
@@ -63,7 +64,7 @@ However it should work with **Facebook Live 360** for ambisonics streaming (at l
     * all the features of OBS-Studio have been retained; regarding audio: audio monitoring, audio filters, VST are all working OOB. 
 
 
-## How to enable surround sound   
+## **How to enable surround sound**   
 
 * Just go to `Settings > Audio >  Channels` dropdown : just select the speaker layout you want (ex: 7.1, 5.1 etc)   
 
@@ -80,12 +81,12 @@ In Settings > Output > Mode: Advanced, go to Audio tab :
 
 ![](https://i.imgur.com/LQ1tDYf.png)
 
-## **Some advanced uses: mpegts and opus**
-* standard rtmp streaming: works out of the box.
+## **Advanced uses**
+     
 * rtmp or mpeg-ts streaming with aac or opus from ffmpeg : 
     * Go to `Settings > Output > Output Mode: Advanced  > Recording` tab > `Custom Output (FFmpeg) > FFmpeg Output Type`: Select `Output to URL` . 
     * `Container format`: mpegts or flv (for rtmp). 
     * `audio encoder settings`:  
         * if encoder is aac (for mpegts or rtmp): the channel_layout needs to be specified for 8.0 , type the option `channel_layout=octagonal` (to avoid ffmpeg confusing it with 7.1);  
         * if encoder is libopus (only for mpegts): for 8.0 and 16.0 channel layouts, type the option `mapping_family=255`
-        * beware, there are two opus encoders: libopus and opus (native ffmpeg encoder); use libopus only.
+        * beware, there are two opus encoders: libopus and opus (native ffmpeg encoder); use libopus only.    
